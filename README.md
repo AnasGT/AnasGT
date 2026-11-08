@@ -21,7 +21,7 @@ I build intelligent systems and AI-powered applications, with a focus on Machine
 https://www.linkedin.com/in/anas-alasmar-a76211302
 
 📷 Instagram  
-https://www.instagram.com/anas_alasmar_
+https://www.instagram.com/anas_.alasmar
 
 📧 Email  
 anasalasmar10@gmail.com
