@@ -11,7 +11,6 @@ I build intelligent systems and AI-powered applications, with a focus on machine
 | [Algerian Dialect TTS](https://github.com/AnasGT/text-to-speech_Algerian_Dialect) | Text-to-speech system for the Algerian dialect: data collection, preprocessing, fine-tuning and inference | Python, Deep Learning |
 | [ML Project](https://github.com/AnasGT/ML-project) | Hands-on classic ML: regression, SVM, decision trees, random forests, k-means, cross-validation | Python, scikit-learn |
 | [HUM 121 Quiz](https://github.com/AnasGT/hum121-quiz) | Practice quiz web app with a draggable AI tutor | JavaScript, Vercel |
-| [Product Import Manager](https://github.com/AnasGT/product-import-system-manager) | Flutter app to manage products imported from many factories | Flutter, Firebase |
 | [Football Team App](https://github.com/AnasGT/Football-Game-Flutter-App) | Flutter game for building your own football team | Flutter, Dart |
 
 ## 🚀 Tech Stack
