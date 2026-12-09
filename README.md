@@ -4,6 +4,8 @@
 
 I build intelligent systems and AI-powered applications, with a focus on machine learning, computer vision, speech, and cross-platform mobile development with Flutter.
 
+🌐 **Portfolio:** [anasgt.github.io](https://anasgt.github.io)
+
 ## ⭐ Featured Projects
 
 | Project | What it is | Stack |
